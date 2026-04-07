@@ -1,1 +1,2 @@
-"# ZeroWaste" 
+# ZeroWaste App
+Projet DevOps
